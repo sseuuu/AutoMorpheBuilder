@@ -22,35 +22,6 @@
       "branch": "main",
       "apkmirror_path": "redditinc/reddit",
       "display_name": "Reddit"
-    },
-    "com.sofascore.results": {
-      "name": "sofascore",
-      "repo": "heval99/Heval-Morphe-Patches",
-      "branch": "main",
-      "apkmirror_path": "sofascore/soccer-scores-and-sports-livescore-sofascore",
-      "display_name": "Sofascore"
-    },
-    "tv.twitch.android.app": {
-      "name": "twitch",
-      "repo": "jordanwoodson/lurk-morphe-patches",
-      "branch": "main",
-      "apkmirror_path": "twitch-interactive-inc/twitch-live-streaming",
-      "display_name": "Twitch"
-    },
-    "com.kevinforeman.nzb360": {
-      "name": "nzb360",
-      "repo": "rushiranpise/morphe-patches",
-      "branch": "main",
-      "apkmirror_path": "kevin-foreman/nzb360",
-      "pin_patch_tag": "v1.18.3",
-      "display_name": "NZB360"
-    },
-    "com.flightradar24free": {
-      "name": "flightradar24",
-      "repo": "rushiranpise/morphe-patches",
-      "branch": "main",
-      "apkmirror_path": "flightradar24-ab/flightradar24-flight-tracker-2",
-      "display_name": "Flightradar24"
     }
   },
   "cli": {
